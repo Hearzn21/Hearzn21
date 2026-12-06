@@ -1,16 +1,16 @@
-## Hi there 👋
+# 何亚星 👋
 
-<!--
-**Hearzn21/Hearzn21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+南京信息工程大学 · 信息工程 2026 届本科 · 计算机视觉方向
 
-Here are some ideas to get you started:
+- 🔭 技术栈：PyTorch / YOLOv8 / TensorRT / ONNX Runtime / PaddleOCR / OpenCV / C++
+- 🌱 关注方向：工业视觉缺陷检测、多目标跟踪、OCR 文字识别、模型轻量化与边缘部署
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 项目导览
+
+| 项目 | 一句话亮点 |
+| --- | --- |
+| [steel-defect-detection](https://github.com/Hearzn21/steel-defect-detection) | 钢材表面缺陷检测：雨雾增强训练使退化场景 mAP50 提升 31 点；TensorRT INT8 加速 3.76 倍；C++ 端侧推理 |
+| [yolov8-bytetrack-tracking](https://github.com/Hearzn21/yolov8-bytetrack-tracking) | 多目标跟踪：MOT17 官方基准，检测器微调 MOTA 22.6→67.2，BoT-SORT 最优 68.9；三关联器与阈值消融 |
+| [paddleocr-demo](https://github.com/Hearzn21/paddleocr-demo) | 车牌检测与识别：yolov8n 检测 mAP50 0.9998；PP-OCRv3 识别微调后端到端精确匹配 81.2%（基线 9.6%） |
+
+每个仓库含完整实验报告（docs/），所有指标可复现。
