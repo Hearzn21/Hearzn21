@@ -11,6 +11,7 @@
 | --- | --- |
 | [steel-defect-detection](https://github.com/Hearzn21/steel-defect-detection) | 钢材表面缺陷检测：雨雾增强训练使退化场景 mAP50 提升 31 点；TensorRT INT8 加速 3.76 倍；C++ 端侧推理 |
 | [yolov8-bytetrack-tracking](https://github.com/Hearzn21/yolov8-bytetrack-tracking) | 多目标跟踪：MOT17 官方基准，检测器微调 MOTA 22.6→67.2，BoT-SORT 最优 68.9；三关联器与阈值消融 |
-| [paddleocr-demo](https://github.com/Hearzn21/paddleocr-demo) | 车牌检测与识别：yolov8n 检测 mAP50 0.9998；PP-OCRv3 识别微调后端到端精确匹配 81.2%（基线 9.6%） |
+| [license-plate-ocr](https://github.com/Hearzn21/license-plate-ocr) | 车牌检测与识别：yolov8n 检测 mAP50 0.9998；PP-OCRv3 识别微调后端到端精确匹配 81.2%（基线 9.6%） |
 
 每个仓库含完整实验报告（docs/），所有指标可复现。
+
